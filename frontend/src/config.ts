@@ -89,22 +89,3 @@ function loadConfig(): Config {
 const config: Config = loadConfig();
 
 export default config;
-
-/**
- * Type-safe access to import.meta.env
- * This helps TypeScript understand the environment variables
- */
-interface ImportMetaEnv {
-  readonly VITE_API_URL: string;
-  readonly VITE_ENVIRONMENT: string;
-  readonly VITE_GOOGLE_CLIENT_ID: string;
-  readonly VITE_STRIPE_PUBLIC_KEY: string;
-  readonly VITE_DEBUG: string;
-  readonly VITE_APP_VERSION: string;
-  readonly DEV: boolean;
-  readonly PROD: boolean;
-}
-
-interface ImportMeta {
-  readonly env: ImportMetaEnv;
-}
