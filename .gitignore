@@ -59,9 +59,30 @@ build/
 .DS_Store
 
 # Environment variables
+# IMPORTANT: Never commit environment files with secrets!
 .env
 .env.local
 .env.*.local
+.env.development
+.env.staging
+.env.production
+
+# Backend environment files
+backend/.env
+backend/.env.local
+backend/.env.development
+backend/.env.staging
+backend/.env.production
+
+# Frontend environment files
+frontend/.env
+frontend/.env.local
+frontend/.env.development
+frontend/.env.staging
+frontend/.env.production
+
+# Exception: Keep example files
+!**/.env.example
 
 # Docker
 *.log
