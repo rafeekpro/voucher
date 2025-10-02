@@ -1,0 +1,20 @@
+{
+  "version": "1.15.0",
+  "installed": "2025-10-01T20:10:56.060Z",
+  "execution_strategy": "adaptive",
+  "tools": {
+    "docker": {
+      "enabled": true,
+      "first": true
+    },
+    "kubernetes": {
+      "enabled": true
+    }
+  },
+  "mcp": {
+    "activeServers": [
+      "context7",
+      "mcp"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "SlashCommand(/pm:epic-decompose:*)",
+      "Bash(for:*)",
+      "Bash(do grep \"^title:\" \"$file\")",
+      "Bash(done)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "context7",
+    "context7",
+    "mcp"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "enabledMcpjsonServers": [
+    "context7",
+    "context7",
+    "mcp"
+  ],
+  "enableAllProjectMcpServers": true
+}
